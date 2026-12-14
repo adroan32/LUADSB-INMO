@@ -16,7 +16,20 @@ layout: default
 
 **Diagrama de arquitectura:**
 
-`[Insertar imagen: diagramas/arquitectura.png]`
+## 1. Arquitectura del sistema
+
+![Arquitectura del sistema](../imágenes/ARQUITECTURA%20DEL%20SISTEMA.jpeg)
+
+
+## 2. Diagrama de clases
+
+![Diagrama de clases](../imágenes/DIAGRAMA%20DE%20CLASES.jpeg)
+
+
+## 3. Diagrama de despliegue
+
+![Diagrama de despliegue](../imágenes/DIAGRAMA%20DE%20DESPLIEGUE.jpeg)
+
 
 **Justificación (contexto real y Requisitos No Funcionales):**
 La elección de una arquitectura monolítica modular en tres capas responde directamente a la realidad operativa de **AC Inversiones Cordillera** y a los requisitos no funcionales definidos en el Análisis[cite: 7]:
