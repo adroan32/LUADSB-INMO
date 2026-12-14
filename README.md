@@ -14,7 +14,7 @@ El sitio publicado en GitHub Pages es la entrega oficial del trabajo. **No se en
 
 | Nombre completo | Rol / Responsabilidad principal | Usuario de GitHub |
 |---|---|---|
-| Eber Aldama | Análisis de requisitos | @ebermoisesav |
+| Eber Aldama | Análisis de requisitos | @ebermoises-byte |
 | Luis Martinez | Modelado y diagramas | @luischena77-star |
 | Adrian Brun | Diseño técnico y documentación | @adroan32 |
 
