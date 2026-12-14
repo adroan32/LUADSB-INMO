@@ -30,7 +30,7 @@ La elección de una arquitectura monolítica modular en tres capas responde dire
 
 ## 2. Diagrama de clases de diseño
 
-`[Insertar imagen: diagramas/clases-diseno.png]`
+![Diagrama de clases](DIAGRAMA%20DE%20CLASES.jpeg)
 
 **Descripción, notación UML y trazabilidad con el Análisis:**
 El diagrama de clases de diseño refina directamente las entidades conceptuales identificadas en el **Modelo de Dominio de la Entrega 2 (Análisis)** (`Agente`, `Cliente`, `Propiedad`, `Transaccion`, `Seguimiento`) incorporando tipos de datos explícitos, visibilidad UML (`-` privado, `+` público), firmas completas de métodos y clases técnicas de soporte (`Service Layer`, `Repository` y `ConexionBD`)[cite: 7]:
