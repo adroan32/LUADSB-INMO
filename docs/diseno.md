@@ -48,7 +48,7 @@ El diagrama de clases de diseño refina directamente las entidades conceptuales 
 
 **Modelo entidad-relación / diagrama físico:**
 
-`[Insertar imagen: diagramas/modelo-er.png]`
+![Diseño de base de datos](DISE%C3%91O%20BASE%20DE%20DATOS.jpeg)
 
 **Diccionario de datos (tablas principales):**
 
@@ -140,7 +140,7 @@ Se presentan los diagramas técnicos correspondientes a los **tres casos de uso 
 
 ### Flujo 1 (CU-01): Alta y Publicación de Propiedad — versión técnica
 
-`[Insertar imagen: diagramas/secuencia-diseno-flujo1.png]`
+![Diagrama de secuencia](DIAGRAMA%20DE%20SECUENCIA.jpeg)
 
 1. `AgenteUI` envía `POST /propiedades/crear/` con los datos del inmueble al controlador `PropiedadController`.
 2. `PropiedadController` valida sesión y permisos, e invoca `PropiedadService.registrarPropiedad(datos)`.
@@ -148,8 +148,6 @@ Se presentan los diagramas técnicos correspondientes a los **tres casos de uso 
 4. `PropiedadRepository` ejecuta `INSERT INTO propiedades (...)` en `PostgreSQL`, retornando el objeto `Propiedad` creado con estado inicial `DISPONIBLE`.
 
 ### Flujo 2 (CU-02): Registro de Reserva de Propiedad — versión técnica
-
-`[Insertar imagen: diagramas/secuencia-diseno-flujo2.png]`
 
 1. `AgenteUI` envía `POST /transacciones/reservar/` al controlador `TransaccionController`.
 2. `TransaccionController` valida el formulario e invoca `TransaccionService.crearReserva(propiedadId, clienteId, agenteId, monto, fechaVenc)`.
@@ -161,8 +159,6 @@ Se presentan los diagramas técnicos correspondientes a los **tres casos de uso 
 5. Si no está disponible, ejecuta `ROLLBACK` y retorna error controlado a `AgenteUI`.
 
 ### Flujo 3 (CU-03): Confirmación de Venta y Cierre — versión técnica
-
-`[Insertar imagen: diagramas/secuencia-diseno-flujo3.png]`
 
 1. `AgenteUI` selecciona una propiedad reservada (o disponible) y envía `POST /transacciones/vender/` a `TransaccionController`.
 2. `TransaccionController` invoca `TransaccionService.confirmarVenta(propiedadId, clienteId, agenteId, montoFinal, modalidadPago)`.
@@ -180,7 +176,7 @@ Se presentan los diagramas técnicos correspondientes a los **tres casos de uso 
 * **Pantalla 3 — Ficha 360° de Cliente y Seguimientos:** `diagramas/ui-pantalla3.png`
 * **Pantalla 4 — Modal / Formulario de Reserva y Venta:** `diagramas/ui-pantalla4.png`
 
-`[Insertar imagen: diagramas/ui-pantalla1.png]`
+![Diseño de interfaz de usuario](DISE%C3%91O%20DE%20INTERFAZ%20DE%20USUARIO.jpeg)
 
 **Prototipo navegable (si aplica):** [Enlace al prototipo interactivo en Figma / GitHub Pages]
 
@@ -208,7 +204,7 @@ Se presentan los diagramas técnicos correspondientes a los **tres casos de uso 
 
 ## 7. Diagrama de despliegue
 
-`[Insertar imagen: diagramas/despliegue.png]`
+![Diagrama de despliegue](DIAGRAMA%20DE%20DESPLIEGUE.jpeg)
 
 **Descripción de nodos, artefactos y protocolos:**
 
